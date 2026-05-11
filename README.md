@@ -1,10 +1,10 @@
 # 🌿 Leaf Disease Detection using Image Processing & SVM
 
-> 🥉 **3rd Prize** — SCSS 2026, Faculty of Automatic Control and Computer Engineering, Iași
+> 🥉 **3rd Prize** - SCSS 2026, Faculty of Automatic Control and Computer Engineering, Iași
 > Section: *Applications in Artificial Vision and Image Analysis (AVAAI)*
 > [scss.ac.tuiasi.ro/2026/rezultate](https://www.scss.ac.tuiasi.ro/2026/rezultate)
-
-
+>
+> 📄 **[Read the paper](./Plant_Disease_Detection_and_Classification_SCSS.pdf)**
 
 A computer vision pipeline for **automated detection and classification of plant leaf diseases** from images, using classical image processing techniques combined with machine learning (SVM classifier).
 
